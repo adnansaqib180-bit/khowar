@@ -6,8 +6,12 @@ import pandas as pd
 import streamlit as st
 
 # --- CONFIGURATION ---
-WORDS_FILE = "raw_khoar.txt"
-DICT_FILE = "dictionary.json"  # Optional: auto-fills meanings if available
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+WORDS_FILE = os.path.join(BASE_DIR, "raw_khoar.txt")
+DICT_FILE = os.path.join(BASE_DIR, "dictionary.json")
+
+WORDS_FILE = os.path.join(BASE_DIR, "raw_khoar.txt")
+DICT_FILE = os.path.join(BASE_DIR, "dictionary.json")  # Optional: auto-fills meanings if available
 DB_FILE = "khowar_annotations.db"
 
 st.set_page_config(page_title="Khowar Dataset Builder", page_icon="🏔️", layout="centered")
