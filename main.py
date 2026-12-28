@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 
 # --- CONFIGURATION ---
-WORDS_FILE = r"c:\Users\USER\OneDrive\Desktop\khowar\raw_khoar.txt"
+WORDS_FILE = "raw_khoar.txt"
 DICT_FILE = "dictionary.json"  # Optional: auto-fills meanings if available
 DB_FILE = "khowar_annotations.db"
 
